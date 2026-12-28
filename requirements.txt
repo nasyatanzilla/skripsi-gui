@@ -1,0 +1,12 @@
+streamlit>=1.50
+altair
+pandas
+numpy
+matplotlib
+seaborn
+scikit-learn
+openpyxl
+tslearn
+lightgbm==4.7.0
+optuna==5.1.0
+scipy
